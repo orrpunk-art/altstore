@@ -1,0 +1,86 @@
+{
+  "name": "orrpunk-art",
+  "subtitle": "MPC Mix for iPhone and iPad",
+  "description": "Free releases for AltStore Classic from orrpunk-art.",
+  "iconURL": "https://orrpunk-art.github.io/altstore/assets/source-icon.png",
+  "website": "https://orrpunk-art.github.io/altstore/",
+  "tintColor": "#F4B550",
+  "apps": [
+    {
+      "name": "MPC Mix",
+      "bundleIdentifier": "art.orrpunk.mpcchop",
+      "developerName": "orrpunk-art",
+      "subtitle": "Live mixing, effects, and MIDI Learn for Akai MPC Sample.",
+      "localizedDescription": "MPC Mix turns your iPhone or iPad into a mixer and effects processor for the Akai MPC Sample. Connect over USB with the MPC Mix bridge running on the sampler. Monitor processed audio from the MPC’s headphone output.\n\n• Mix pads with level, pan, mute, solo, and an insert chain.\n• Shape sounds with EQ, compression, Warmth saturation, tape, delay, reverb, chorus, flanger, and granular processing.\n• Edit sample slices, play Mix Keys, and edit instrument notes in the Piano Roll.\n• Record selected pads, audition takes, and export separate WAV files.\n• Map external MIDI controller knobs, faders, and buttons to mixer and effect controls with MIDI Learn. Save and share mapping profiles.\n• Host compatible AUv3 effects and instruments installed separately on your device. Plug-in availability depends on the device, plug-in, and installed signature.\n\nRequires iOS or iPadOS 16.4 or later. Live MPC processing requires an Akai MPC Sample, a data-capable USB connection, local network permission, and the companion bridge for your firmware version. This is an independent beta by orrpunk-art.\n\nDownload the bridge for your firmware and follow the microSD guide at https://orrpunk-art.github.io/altstore/#sd-bridge",
+      "iconURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/icon.png",
+      "tintColor": "#F4B550",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/iphone/mixer.png",
+            "width": 2796,
+            "height": 1290
+          },
+          {
+            "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/iphone/eq.png",
+            "width": 2796,
+            "height": 1290
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/ipad/mixer.png",
+            "width": 2746,
+            "height": 1908
+          },
+          {
+            "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/ipad/midi.png",
+            "width": 2746,
+            "height": 1908
+          },
+          {
+            "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/ipad/master.png",
+            "width": 2360,
+            "height": 1640
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "96",
+          "minOSVersion": "16.4",
+          "size": 15075321,
+          "sha256": "b3397fe1602ce0576daa50965977ded63c6e3bb0dd9bc1832d0f079c44f8b62c",
+          "date": "2026-12-07",
+          "localizedDescription": "Adds MIDI Learn for external MIDI controllers. Map knobs, faders, and buttons to mixer and effect controls, with pickup for absolute faders, relative encoders, 14-bit CC, and MIDI feedback. Create, import, and export mapping profiles. Open Settings → MIDI in MPC Mix to get started.\n\nRequires iOS or iPadOS 16.4 or later. The matching bridge ZIP for each MPC Sample firmware is included with this release. Follow the microSD installation instructions before connecting for live MPC processing.",
+          "downloadURL": "https://github.com/orrpunk-art/altstore/releases/download/mpc-mix-0.2.0-96/mpc-mix-0.2.0-96.ipa"
+        },
+        {
+          "version": "0.2.0",
+          "buildVersion": "92",
+          "minOSVersion": "16.4",
+          "size": 14752142,
+          "sha256": "6d4d6cdfb005dbf625da492af711153ccfbfc8c5aa06c1faaabeb3ccc3bd97cc",
+          "date": "2026-12-07",
+          "localizedDescription": "First public AltStore Classic beta for iPhone and iPad.\n\nMix pads with level, pan, mute and solo. Use built-in effects or host compatible Audio Units already installed on the device. Edit slices and instrument notes, record selected pads and export WAV stems.\n\nRequires iOS or iPadOS 16.4 or later. Live MPC processing requires the matching MPC Mix companion bridge for your Akai MPC Sample firmware.",
+          "downloadURL": "https://github.com/orrpunk-art/altstore/releases/download/mpc-mix-0.2.0-92/mpc-mix-0.2.0-92.ipa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "inter-app-audio"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Connect to your MPC MIx bridge on the Mac or the MPC USB network.",
+          "NSBluetoothAlwaysUsageDescription": "Connect to Bluetooth MIDI controllers and map their controls in MPC Mix."
+        }
+      }
+    }
+  ],
+  "news": [],
+  "featuredApps": [
+    "art.orrpunk.mpcchop"
+  ]
+}

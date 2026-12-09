@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MPC Mix is a mixer and effects rack for the Akai MPC Sample. Free for iPhone and iPad through AltStore Classic.">
+  <meta name="theme-color" content="#14151a">
+  <link rel="icon" href="assets/mpc-mix/icon.png">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="site.js?v=3" defer></script>
+  <title>MPC Mix for iPhone and iPad</title>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="wordmark" href="./"><img src="assets/mpc-mix/icon.png" width="32" height="32" alt=""> MPC Mix</a>
+    <nav aria-label="Page links"><a href="#sd-bridge">microSD Bridge</a><a href="#release-notes">Release Notes</a><a href="#install">Installation Guide</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="platform">iPhone &amp; iPad · AltStore Classic</p>
+        <h1 id="title">MPC Mix</h1>
+        <p class="lead">A live mixer and effects rack for Akai MPC Sample.</p>
+        <p class="summary">Shape each pad, host Audio Units, and record separate WAV tracks. Connect by USB and monitor the processed signal from your MPC.</p>
+        <div class="actions">
+          <a class="button primary" aria-describedby="altstore-requirement" href="altstore-classic://source?url=https%3A%2F%2Forrpunk-art.github.io%2Faltstore%2Fsource.json">Add to AltStore</a>
+          <a class="button secondary" id="download" href="https://github.com/orrpunk-art/altstore/releases">Download IPA</a>
+        </div>
+        <p class="note install-hint" id="altstore-requirement">Opens AltStore Classic 2.2+ on iPhone or iPad. <a href="#install">Set up AltStore or add the source manually</a>.</p>
+        <p class="release-meta" id="release-meta">Free beta · iOS and iPadOS 16.4+</p>
+      </div>
+      <figure class="hero-screen">
+        <img src="assets/mpc-mix/ipad/mixer.png" alt="MPC Mix mixer on iPad with pad channel faders, pad EQ, and sends">
+      </figure>
+    </section>
+    <section class="features" aria-label="MPC Mix features">
+      <article><h2>Mix each pad</h2><p>Set level, pan, mute and solo. Open a pad’s insert chain or work on the master mix.</p></article>
+      <article><h2>Build your signal chain</h2><p>Use EQ, compression, Warmth, tape, delay, reverb, modulation and granular processing. Host compatible AUv3 effects or instruments installed on your device. Use MIDI Learn to map faders, knobs, and buttons from an external controller.</p></article>
+      <article><h2>Play, edit and record</h2><p>Adjust sample slices, play Mix Keys, and edit instrument notes in Piano Roll. Arm pads for multitrack takes, audition them in Timeline and export WAV stems.</p></article>
+    </section>
+    <section class="screens" aria-labelledby="screens">
+      <div class="screens-heading">
+        <h2 id="screens">Screenshots</h2>
+        <div class="gallery-controls" hidden>
+          <span class="gallery-count" role="status"></span>
+          <button type="button" class="gallery-prev" aria-label="Previous screenshot" aria-controls="gallery-track">←</button>
+          <button type="button" class="gallery-next" aria-label="Next screenshot" aria-controls="gallery-track">→</button>
+        </div>
+      </div>
+      <div class="gallery">
+        <div class="gallery-track" id="gallery-track" role="group" aria-label="Screenshot gallery" tabindex="0">
+          <figure>
+            <a href="assets/mpc-mix/ipad/mixer.png"><img src="assets/mpc-mix/ipad/mixer.png" width="2746" height="1908" loading="lazy" alt="MPC Mix channel faders, pad EQ, and sends on iPad"></a>
+            <figcaption>Mixer on iPad</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/mpc-mix/ipad/midi.png"><img src="assets/mpc-mix/ipad/midi.png" width="2746" height="1908" loading="lazy" alt="MPC Mix MIDI Learn, controller inputs, and assignable parameters on iPad"></a>
+            <figcaption>MIDI settings on iPad</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/mpc-mix/iphone/mixer.png"><img src="assets/mpc-mix/iphone/mixer.png" width="2796" height="1290" loading="lazy" alt="Mixer channel strips and pad bank on iPhone"></a>
+            <figcaption>Mixer on iPhone</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/mpc-mix/iphone/eq.png"><img src="assets/mpc-mix/iphone/eq.png" width="2796" height="1290" loading="lazy" alt="EQ curve and band controls on iPhone"></a>
+            <figcaption>EQ on iPhone</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/mpc-mix/ipad/master.png"><img src="assets/mpc-mix/ipad/master.png" width="2360" height="1640" loading="lazy" alt="Master EQ, detailed inspector and output meters on iPad"></a>
+            <figcaption>Master EQ on iPad</figcaption>
+          </figure>
+        </div>
+        <div class="gallery-thumbnails" role="group" aria-label="Choose a screenshot" hidden></div>
+      </div>
+    </section>
+    <div class="details">
+      <section id="install" aria-labelledby="install-title">
+        <h2 id="install-title">Installation Guide</h2>
+        <ol>
+          <li>Install AltServer on a <a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos">Mac</a> or <a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows">Windows PC</a>. Connect your device, trust the computer and use AltServer’s <strong>Install AltStore</strong> menu.</li>
+          <li>Once AltStore Classic is installed, open this page in Safari on your iPhone or iPad. Tap <strong>Add to AltStore</strong>, allow Safari to open AltStore if prompted, then confirm adding <strong>orrpunk-art</strong>.</li>
+          <li>In AltStore Classic, open MPC Mix and tap <strong>FREE</strong>. Leave AltServer running while installing or refreshing the app.</li>
+          <li>For live audio, <a href="#sd-bridge">install the bridge on your MPC Sample’s microSD card</a>.</li>
+        </ol>
+        <p>If the button does not open AltStore, copy the source URL and paste it into <strong>AltStore Classic → Browse → Sources → +</strong>.</p>
+        <div class="source-address">
+          <a id="source-url" href="source.json">https://orrpunk-art.github.io/altstore/source.json</a>
+          <button class="button secondary" id="copy-source" type="button" hidden>Copy source URL</button>
+          <span class="note" id="copy-status" role="status"></span>
+        </div>
+        <p class="note">A free Apple Account supports up to three active sideloaded apps, including AltStore. Refresh them within seven days. <a href="https://faq.altstore.io/altstore-classic/your-altstore">AltStore Classic limits</a></p>
+      </section>
+      <section id="release-notes" aria-labelledby="release-title">
+        <h2 id="release-title">Release Notes</h2>
+        <div id="versions"><p class="note">See the release history on GitHub.</p></div>
+        <a href="https://github.com/orrpunk-art/altstore/releases">All releases on GitHub</a>
+      </section>
+    </div>
+    <section class="sd-guide" id="sd-bridge" aria-labelledby="sd-title">
+      <h2 id="sd-title">Install the MPC Sample bridge</h2>
+      <p>Check the firmware version on your MPC Sample and choose its ZIP below. Save your project and back up any existing <code>autorun/</code>, <code>autorun.sh</code>, and <code>ChopFX/</code> on your exFAT microSD card before copying. The bridge restarts the MPC application when it starts.</p>
+      <div class="sd-firmwares">
+        <article>
+          <h3>Firmware 1.3.0.12</h3>
+          <a class="button secondary" href="https://github.com/orrpunk-art/altstore/releases/download/mpc-mix-0.2.0-96/MPC-Mix-SD-1.3.0.12.zip">Download 1.3.0.12 ZIP</a>
+          <ol>
+            <li>Extract the ZIP and copy the <code>autorun/</code> and <code>ChopFX/</code> folders to the root of your exFAT microSD card.</li>
+            <li>Insert the card in the MPC Sample and select <strong>Start</strong> when the MPC Mix prompt appears.</li>
+          </ol>
+        </article>
+        <article>
+          <h3>Firmware 1.4.0.8</h3>
+          <a class="button secondary" href="https://github.com/orrpunk-art/altstore/releases/download/mpc-mix-0.2.0-96/MPC-Mix-SD-1.4.0.8.zip">Download 1.4.0.8 ZIP</a>
+          <ol>
+            <li>Extract the ZIP and copy <code>autorun.sh</code> and <code>ChopFX/</code> to the root of your exFAT microSD card.</li>
+            <li>On the MPC Sample, open <strong>SHIFT + PAD 8 → MIDI CONFIG → Dev Enhancements</strong> and turn on <strong>Developer Mode</strong>.</li>
+            <li>Reinsert the card and choose <strong>Yes</strong>. If the same prompt appears again after MPC Mix starts, choose <strong>No</strong>.</li>
+          </ol>
+        </article>
+      </div>
+      <p>After the restart, connect your iPhone or iPad to the MPC Sample with a data-capable USB cable. Open MPC Mix and allow local network access.</p>
+      <p class="note">For a stock session, turn off the MPC Sample, remove the bridge card, and power it back on.</p>
+    </section>
+  </main>
+  <footer class="wrap bottom">
+    <span>Independent beta by orrpunk-art</span>
+    <a href="https://github.com/orrpunk-art/altstore">GitHub</a>
+  </footer>
+</body>
+</html>

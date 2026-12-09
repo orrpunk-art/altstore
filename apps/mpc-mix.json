@@ -1,0 +1,41 @@
+{
+  "name": "MPC Mix",
+  "bundleIdentifier": "art.orrpunk.mpcchop",
+  "developerName": "orrpunk-art",
+  "subtitle": "Live mixing, effects, and MIDI Learn for Akai MPC Sample.",
+  "localizedDescription": "MPC Mix turns your iPhone or iPad into a mixer and effects processor for the Akai MPC Sample. Connect over USB with the MPC Mix bridge running on the sampler. Monitor processed audio from the MPC’s headphone output.\n\n• Mix pads with level, pan, mute, solo, and an insert chain.\n• Shape sounds with EQ, compression, Warmth saturation, tape, delay, reverb, chorus, flanger, and granular processing.\n• Edit sample slices, play Mix Keys, and edit instrument notes in the Piano Roll.\n• Record selected pads, audition takes, and export separate WAV files.\n• Map external MIDI controller knobs, faders, and buttons to mixer and effect controls with MIDI Learn. Save and share mapping profiles.\n• Host compatible AUv3 effects and instruments installed separately on your device. Plug-in availability depends on the device, plug-in, and installed signature.\n\nRequires iOS or iPadOS 16.4 or later. Live MPC processing requires an Akai MPC Sample, a data-capable USB connection, local network permission, and the companion bridge for your firmware version. This is an independent beta by orrpunk-art.\n\nDownload the bridge for your firmware and follow the microSD guide at https://orrpunk-art.github.io/altstore/#sd-bridge",
+  "iconURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/icon.png",
+  "tintColor": "#F4B550",
+  "category": "utilities",
+  "screenshots": {
+    "iphone": [
+      {
+        "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/iphone/mixer.png",
+        "width": 2796,
+        "height": 1290
+      },
+      {
+        "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/iphone/eq.png",
+        "width": 2796,
+        "height": 1290
+      }
+    ],
+    "ipad": [
+      {
+        "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/ipad/mixer.png",
+        "width": 2746,
+        "height": 1908
+      },
+      {
+        "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/ipad/midi.png",
+        "width": 2746,
+        "height": 1908
+      },
+      {
+        "imageURL": "https://orrpunk-art.github.io/altstore/assets/mpc-mix/ipad/master.png",
+        "width": 2360,
+        "height": 1640
+      }
+    ]
+  }
+}
